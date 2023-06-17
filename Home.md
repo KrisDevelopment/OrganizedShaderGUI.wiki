@@ -17,7 +17,7 @@ HLSL Example:
 ![image](https://github.com/KrisDevelopment/OrganizedShaderGUI/assets/35272196/1a9a29c6-acd6-4705-8314-c9367d2f882f)
 
 Amplify Example:
-![image](https://github.com/KrisDevelopment/OrganizedShaderGUI/assets/35272196/de8cd221-2ff0-4c33-a7f8-df64308e5cd5)
+![image](https://github.com/KrisDevelopment/OrganizedShaderGUI/assets/35272196/f6f9d802-2bf4-4f0c-9ea8-c840c2e53771)
 
 The GUI also supports searching for properties. Here's an example:
 ![image](https://github.com/KrisDevelopment/OrganizedShaderGUI/assets/35272196/e118ad2d-6d25-4b32-9119-50c8b3241a2f)
